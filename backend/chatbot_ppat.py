@@ -1,22 +1,3 @@
-# -*- coding: utf-8 -*-
-"""Chatbot_PPAT.ipynb
-
-Chatbot FAQ PPAT - Portal Mitra Kerja Kementerian ATR/BPN
-Dibuat sebagai dummy untuk keperluan pengembangan & demo.
-"""
-
-# ============================================================
-# Cell 1 — Instalasi library
-# ============================================================
-
-# !pip install -q pandas numpy scikit-learn nltk ipywidgets
-
-"""## Import Library"""
-
-# ============================================================
-# Cell 2 — Import library
-# ============================================================
-
 import pandas as pd
 import numpy as np
 import re

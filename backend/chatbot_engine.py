@@ -1,13 +1,3 @@
-"""
-chatbot_engine.py
-TF-IDF engine untuk FAQ PPAT ATR/BPN.
-
-Single source of truth: data/konten.json
-  - Dibaca backend untuk TF-IDF
-  - Disajikan ke frontend via GET /konten
-  - Tambah/edit konten = edit konten.json saja
-"""
-
 import json
 import re
 from pathlib import Path
@@ -34,12 +24,6 @@ def _load_konten() -> list[dict]:
 
 
 def _build_dataset(konten: list[dict]) -> pd.DataFrame:
-    """
-    Ekstrak setiap seksi dari konten.json menjadi baris dataset.
-    judul seksi  → 'pertanyaan'
-    isi seksi    → 'jawaban'
-    label topik  → 'kategori'
-    """
     rows = []
     for topik in konten:
         kategori = topik["label"]

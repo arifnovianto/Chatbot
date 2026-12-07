@@ -9,7 +9,8 @@ Original file is located at
 Instalasi library
 """
 
-!pip install -q pandas numpy scikit-learn nltk
+# Install dependencies before running this script:
+# pip install -q pandas numpy scikit-learn nltk
 
 """Import library"""
 
@@ -372,7 +373,7 @@ def tangani_kirim(sender):
     if not pertanyaan:
         return
     proses_tanya(pertanyaan)
-    input_pertanyaan.value = ''9
+    input_pertanyaan.value = '9'
 
 # Hubungkan event handler
 tombol_kirim.on_click(tangani_kirim)
